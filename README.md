@@ -1,6 +1,6 @@
 # tunasonmez.com
 
-<p><img src="https://img.shields.io/badge/TR-T%C3%BCrk%C3%A7e-0b7a52?style=for-the-badge" alt="Türkçe"> <a href="README.en.md"><img src="https://img.shields.io/badge/EN-English-d9dcd6?style=for-the-badge&labelColor=8a9097" alt="English"></a></p>
+<p><kbd>✅ <b>TR</b> · Türkçe</kbd> <a href="README.en.md"><kbd><b>EN</b> · English</kbd></a></p>
 
 Kişisel portföy sitemin kaynak kodu: **[tunasonmez.com](https://tunasonmez.com)**
 
