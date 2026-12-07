@@ -23,6 +23,14 @@ def page(fname, title, desc, current, body):
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ali Tuna Sönmez">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="https://tunasonmez.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -164,7 +172,7 @@ home = f'''<section class="hero"><div class="wrap">
 }}
 </script>'''
 page("index.html", "Ali Tuna Sönmez · İş Analitiği ve Raporlama",
-     "Ali Tuna Sönmez: iş analitiği, finansal raporlama ve Mikro ERP veri entegrasyonu projeleri.", None, home)
+     "İş analitiği ve raporlama portföyü: finans paneli, hedef ve prim modeli, SOS Saha. Canlı demolar ve vaka anlatımları.", None, home)
 
 # ---------- projeler ----------
 rows = ""
