@@ -30,7 +30,7 @@ def page(fname, title, desc, current, body):
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261208">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -47,7 +47,7 @@ def page(fname, title, desc, current, body):
   <nav class="foot-icons" aria-label="Bağlantılar"><a href="mailto:{MAIL}">{IC_MAIL}E-posta</a><a href="{LI}" target="_blank" rel="noopener">{IC_LI}LinkedIn</a><a href="{GH}" target="_blank" rel="noopener">{IC_GH}GitHub</a><a href="ozgecmis.html">{IC_CV}Özgeçmiş</a></nav>
   <div class="fine"><span>© 2026 Ali Tuna Sönmez</span><span>Proje görsellerinde örnek veri kullanılmıştır.</span></div>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261208"></script>
 </body>
 </html>
 '''
