@@ -95,7 +95,7 @@ home = f'''<section class="hero"><div class="wrap">
   <div>
     <div class="status"><b></b>İş analitiği ve raporlama rollerine açığım</div>
     <h1>Ham ve dağınık veriyi iş kararlarına yön veren <span class="acc">raporlara</span> dönüştürüyorum.</h1>
-    <p class="lede">Dört yıldır çok şubeli bir perakende işletmesinin raporlama, ön muhasebe ve stok tarafını yürütüyorum. Excel'le başlayan bu işi <em>her gün kullanılan bir finans paneline</em>, veriye dayalı bir prim modeline ve Mikro ERP'ye bağlı bir saha uygulamasına dönüştürdüm. Kurumsal bir ekipte ERP, CRM ve operasyon sistemlerinden gelen veriyi <em>ETL ile temizleyip KPI raporlarına ve yönetim panellerine</em> dönüştürerek katkı sağlamak istiyorum.</p>
+    <p class="lede">Dört yıldır çok şubeli bir perakende işletmesinin raporlama, ön muhasebe ve stok süreçlerini yönetiyorum. Excel ile başlayan bu yapıyı; <em>günlük kullanılan bir finans paneline</em>, veriye dayalı bir prim modeline ve Mikro ERP ile entegre bir saha uygulamasına dönüştürdüm. Şimdi ise kurumsal bir ekipte ERP, CRM ve operasyon sistemlerinden gelen verileri ETL süreçleriyle işleyip <em>KPI raporlarına ve yönetim panellerine</em> dönüştürerek değer katmak istiyorum.</p>
     <div class="cta"><a class="btn solid" href="projeler.html">Projeleri gör →</a><a class="btn" href="ozgecmis.html">Özgeçmiş →</a></div>
   </div>
   <aside class="report" aria-label="Örnek haftalık rapor">
